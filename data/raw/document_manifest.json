@@ -1,0 +1,227 @@
+[
+    {
+        "document_id": "HR-001",
+        "title": "Employee Leave Policy",
+        "department": "Human Resources",
+        "category": "Employee Benefits",
+        "version": "1.0",
+        "effective_date": "2026-12-01",
+        "document_type": "Internal Company Policy",
+        "folder": "hr",
+        "filename": "employee_leave_policy",
+        "formats": [
+            "pdf",
+            "docx"
+        ]
+    },
+    {
+        "document_id": "HR-002",
+        "title": "Remote Work Policy",
+        "department": "Human Resources",
+        "category": "Workplace Policy",
+        "version": "1.0",
+        "effective_date": "2026-12-01",
+        "document_type": "Internal Company Policy",
+        "folder": "hr",
+        "filename": "remote_work_policy",
+        "formats": [
+            "pdf",
+            "docx"
+        ]
+    },
+    {
+        "document_id": "HR-003",
+        "title": "Employee Onboarding Policy",
+        "department": "Human Resources",
+        "category": "Employee Lifecycle",
+        "version": "1.0",
+        "effective_date": "2026-12-01",
+        "document_type": "Internal Company Policy",
+        "folder": "hr",
+        "filename": "employee_onboarding_policy",
+        "formats": [
+            "pdf",
+            "docx"
+        ]
+    },
+    {
+        "document_id": "IT-001",
+        "title": "IT Helpdesk and Ticket Priority Policy",
+        "department": "Information Technology",
+        "category": "IT Service Management",
+        "version": "1.0",
+        "effective_date": "2026-12-01",
+        "document_type": "Internal Company Policy",
+        "folder": "it",
+        "filename": "it_helpdesk_priority_policy",
+        "formats": [
+            "pdf",
+            "docx"
+        ]
+    },
+    {
+        "document_id": "IT-002",
+        "title": "Password and Account Access Policy",
+        "department": "Information Technology",
+        "category": "Identity and Access Management",
+        "version": "1.0",
+        "effective_date": "2026-12-01",
+        "document_type": "Internal Company Policy",
+        "folder": "it",
+        "filename": "password_account_access_policy",
+        "formats": [
+            "pdf",
+            "docx"
+        ]
+    },
+    {
+        "document_id": "IT-003",
+        "title": "IT Asset Management Policy",
+        "department": "Information Technology",
+        "category": "IT Asset Management",
+        "version": "1.0",
+        "effective_date": "2026-12-01",
+        "document_type": "Internal Company Policy",
+        "folder": "it",
+        "filename": "it_asset_management_policy",
+        "formats": [
+            "pdf",
+            "docx"
+        ]
+    },
+    {
+        "document_id": "SEC-001",
+        "title": "Security Incident Reporting Policy",
+        "department": "Security",
+        "category": "Incident Management",
+        "version": "1.0",
+        "effective_date": "2026-12-01",
+        "document_type": "Internal Company Policy",
+        "folder": "security",
+        "filename": "security_incident_reporting_policy",
+        "formats": [
+            "pdf",
+            "docx"
+        ]
+    },
+    {
+        "document_id": "SEC-002",
+        "title": "Phishing and Email Security Policy",
+        "department": "Security",
+        "category": "Email Security",
+        "version": "1.0",
+        "effective_date": "2026-12-01",
+        "document_type": "Internal Company Policy",
+        "folder": "security",
+        "filename": "phishing_email_security_policy",
+        "formats": [
+            "pdf",
+            "docx"
+        ]
+    },
+    {
+        "document_id": "SEC-003",
+        "title": "Data Protection and Access Control Policy",
+        "department": "Security",
+        "category": "Data Security",
+        "version": "1.0",
+        "effective_date": "2026-12-01",
+        "document_type": "Internal Company Policy",
+        "folder": "security",
+        "filename": "data_protection_access_control_policy",
+        "formats": [
+            "pdf",
+            "docx"
+        ]
+    },
+    {
+        "document_id": "FIN-001",
+        "title": "Procurement and Purchase Approval Policy",
+        "department": "Finance",
+        "category": "Procurement",
+        "version": "1.0",
+        "effective_date": "2026-12-01",
+        "document_type": "Internal Company Policy",
+        "folder": "finance",
+        "filename": "procurement_purchase_approval_policy",
+        "formats": [
+            "pdf",
+            "docx"
+        ]
+    },
+    {
+        "document_id": "FIN-002",
+        "title": "Employee Expense Reimbursement Policy",
+        "department": "Finance",
+        "category": "Expense Management",
+        "version": "1.0",
+        "effective_date": "2026-12-01",
+        "document_type": "Internal Company Policy",
+        "folder": "finance",
+        "filename": "employee_expense_reimbursement_policy",
+        "formats": [
+            "pdf",
+            "docx"
+        ]
+    },
+    {
+        "document_id": "FIN-003",
+        "title": "Vendor Management Policy",
+        "department": "Finance",
+        "category": "Vendor Management",
+        "version": "1.0",
+        "effective_date": "2026-12-01",
+        "document_type": "Internal Company Policy",
+        "folder": "finance",
+        "filename": "vendor_management_policy",
+        "formats": [
+            "pdf",
+            "docx"
+        ]
+    },
+    {
+        "document_id": "CS-001",
+        "title": "Support Case Management and SLA Policy",
+        "department": "Customer Success",
+        "category": "Customer Support Operations",
+        "version": "1.0",
+        "effective_date": "2026-12-01",
+        "document_type": "Internal Company Policy",
+        "folder": "customer_success",
+        "filename": "support_case_management_sla_policy",
+        "formats": [
+            "pdf",
+            "docx"
+        ]
+    },
+    {
+        "document_id": "CS-002",
+        "title": "Customer Escalation Policy",
+        "department": "Customer Success",
+        "category": "Customer Escalation Management",
+        "version": "1.0",
+        "effective_date": "2026-12-01",
+        "document_type": "Internal Company Policy",
+        "folder": "customer_success",
+        "filename": "customer_escalation_policy",
+        "formats": [
+            "pdf",
+            "docx"
+        ]
+    },
+    {
+        "document_id": "CS-003",
+        "title": "Customer Data Handling Policy",
+        "department": "Customer Success",
+        "category": "Customer Data Protection",
+        "version": "1.0",
+        "effective_date": "2026-12-01",
+        "document_type": "Internal Company Policy",
+        "folder": "customer_success",
+        "filename": "customer_data_handling_policy",
+        "formats": [
+            "pdf",
+            "docx"
+        ]
+    }
+]
